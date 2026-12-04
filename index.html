@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Volunteering Center</title>
+    <style>
+      fieldset {
+        border: 2px solid #6a8b98;
+        padding: 20px;
+        margin: 20px;
+        background-color: #e2c4a6;
+        width: 80%;
+      }
+      legend {
+        color: #6a8b98;
+        font-family: Copperplate, Fantasy;
+        text-shadow: 2px 2px 4px #56352d;
+      }
+      label {
+        color: #56352d;
+        font-family: Copperplate, Fantasy;
+      }
+    </style>
+  </head>
+  <body style="background-image: url(./imgs/download.jpg)">
+    <h1
+      style="
+        color: #56352d;
+        font-family: Copperplate, Fantasy;
+        text-shadow: 2px 2px 4px #e2c4a6;
+      "
+    >
+      Welcome to the Volunteering Center
+    </h1>
+    <p
+      style="
+        color: #e2c4a6;
+        font-family: Copperplate, Fantasy;
+        text-shadow: 2px 2px 4px #56352d;
+      "
+    >
+      <bold
+        >Fill the form below to sign up for volunteering opportunities.</bold
+      >
+    </p>
+
+    <fieldset>
+      <legend>Personal Information</legend>
+      <label for="Fullname">Full Name:</label>
+      <input
+        type="text"
+        id="Fullname"
+        name="Fullname"
+        placeholder="Enter your full name"
+        required
+        minlength="3"
+        maxlength="50"
+      /><br /><br />
+      <label for="Email">Email Address:</label>
+      <input
+        type="email"
+        id="Email"
+        name="Email"
+        placeholder="Enter your email"
+        required
+      /><br /><br />
+      <label for="age">Age:</label>
+      <input
+        type="number"
+        id="age"
+        min="18"
+        max="55"
+        name="age"
+        placeholder="e.g.  25"
+        required
+      /><br /><br />
+      <label for="phone">Phone Number:</label>
+      <input
+        type="tel"
+        id="phone"
+        name="phone"
+        placeholder="e.g.  123-456-7890"
+        required
+      />
+      <br /><br />
+      <label for="date">Date of Birth:</label>
+      <input type="date" id="date" name="date" /><br /><br />
+      <label for="gender">Gender:</label>
+      <input type="radio" id="male" name="gender" value="male" />
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="female" />
+      <label for="female">Female</label><br /><br />
+      <label for="upload">Upload Personal Photo:</label>
+      <input type="file" id="upload" name="upload" accept="image/*" />
+    </fieldset>
+    <fieldset>
+      <legend>Qualifications</legend>
+      <label for="education">Highest Level of Education:</label>
+      <select id="education" name="education">
+        <option value="highschool">High School</option>
+        <option value="bachelor">Bachelor's Degree</option>
+        <option value="master">Master's Degree</option>
+        <option value="phd">PhD</option>
+      </select>
+      <br /><br />
+      <label for="graduation">Graduation Year:</label>
+      <input
+        type="number"
+        id="graduation"
+        name="graduation"
+        min="1900"
+        max="2026"
+      />
+      <br /><br />
+      <label for="expyears">Years of volunteering experience:</label>
+      <input type="range" id="expyears" name="expyears" min="0" max="50" />
+      <br /><br />
+      <label for="experience">Relevant Experience:</label><br /><br />
+      <textarea
+        id="experience"
+        name="experience"
+        rows="6"
+        cols="70"
+        maxlength="500"
+        style="resize: none"
+        placeholder="Describe your relevant experience"
+        required
+      ></textarea>
+      <br /><br />
+      <label for="cv">Upload CV:</label>
+      <input type="file" id="cv" name="cv" accept=".pdf,.doc,.docx" required />
+    </fieldset>
+    <fieldset>
+      <legend>Volunteering Preferences</legend>
+      <input type="radio" id="pref" name="pref" value="kitchen" />
+      <label for="pref">community kitchens</label>
+      <br />
+      <input type="radio" id="pref" name="pref" value="elderly" />
+      <label for="pref">elderly care</label>
+      <br />
+      <input type="radio" id="pref" name="pref" value="education" />
+      <label for="pref">Tutoring</label>
+      <br />
+      <input type="radio" id="pref" name="pref" value="environment" />
+      <label for="pref">Planting trees</label>
+      <br />
+      <input type="radio" id="pref" name="pref" value="animal" />
+      <label for="pref">Helping at shelters</label>
+      <br />
+      <input type="radio" id="pref" name="pref" value="culture" />
+      <label for="pref">Assisting at local libraries</label>
+      <br /><br />
+      <label for="skills">Choose your skills:</label>
+      <br />
+      <input type="checkbox" id="skills" name="skills" value="communication" />
+      <label for="skills">Communication</label><br />
+      <input type="checkbox" id="skills" name="skills" value="teamwork" />
+      <label for="skills">Teamwork</label><br />
+      <input type="checkbox" id="skills" name="skills" value="cooking" />
+      <label for="skills">Cooking</label><br />
+      <input type="checkbox" id="skills" name="skills" value="teaching" />
+      <label for="skills">Teaching</label><br />
+      <input type="checkbox" id="skills" name="skills" value="firstaid" />
+      <label for="skills">First Aid</label><br />
+      <input type="checkbox" id="skills" name="skills" value="gardening" />
+      <label for="skills">Gardening</label><br />
+      <input type="checkbox" id="skills" name="skills" value="animalcare" />
+      <label for="skills">Animal Care</label><br />
+      <input type="checkbox" id="skills" name="skills" value="fundraising" />
+      <label for="skills">Fundraising</label><br />
+      <input type="checkbox" id="skills" name="skills" value="eventplanning" />
+      <label for="skills">Event Planning</label>
+    </fieldset>
+    <fieldset>
+      <legend>Availability</legend>
+      <label for="days">Select the days you are available:</label><br />
+      <input type="checkbox" id="days" name="days" value="saturday" />
+      <label for="days">Saturday</label><br />
+      <input type="checkbox" id="days" name="days" value="sunday" />
+      <label for="days">Sunday</label><br />
+      <input type="checkbox" id="days" name="days" value="monday" />
+      <label for="days">Monday</label><br />
+      <input type="checkbox" id="days" name="days" value="tuesday" />
+      <label for="days">Tuesday</label><br />
+      <input type="checkbox" id="days" name="days" value="wednesday" />
+      <label for="days">Wednesday</label><br />
+      <input type="checkbox" id="days" name="days" value="thursday" />
+      <label for="days">Thursday</label><br />
+      <input type="checkbox" id="days" name="days" value="friday" />
+      <label for="days">Friday</label><br /><br />
+      <label for="time">Select your availability time:</label>
+      <input type="time" id="time" name="time" />
+    </fieldset>
+    <fieldset>
+      <legend>Why do you want to volunteer?</legend>
+      <textarea
+        id="why"
+        name="why"
+        rows="6"
+        cols="70"
+        style="resize: none"
+        placeholder="Please explain your motivation for volunteering"
+      ></textarea>
+    </fieldset>
+    <fieldset>
+      <legend>Preferred branch</legend>
+      <select id="branch" name="branch">
+        <option value="main">Main Branch</option>
+        <option value="sub">Sub Branch</option>
+      </select>
+    </fieldset>
+    <fieldset>
+      <legend>Additional Information</legend>
+      <label for="color">Provide your favorite color:</label>
+      <input type="color" id="color" name="color" value="#6a8b98" />
+      <br /><br />
+      <label for="starting">Starting Date:</label>
+      <input type="date" id="starting" name="starting" />
+      <br /><br />
+      <input type="checkbox" id="terms" name="terms" required />
+      <label for="terms">I agree to the terms and conditions</label>
+    </fieldset>
+    <br />
+    <button
+      type="submit"
+      style="
+        background-color: #6a8b98;
+        color: #e2c4a6;
+        font-family: Copperplate, Fantasy;
+        border-color: #56352d;
+      "
+    >
+      Submit Form
+    </button>
+    <button
+      type="reset"
+      style="
+        background-color: #e2c4a6;
+        color: #6a8b98;
+        font-family: Copperplate, Fantasy;
+        border-color: #56352d;
+      "
+    >
+      Clear Form
+    </button>
+  </body>
+</html>
